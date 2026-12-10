@@ -40,11 +40,11 @@
     <td>A FastAPI service that compares resumes with job descriptions using Gemini, LangChain, and ChromaDB. It identifies skill gaps, suggests ATS-friendly improvements, and generates interview questions.</td>
   </tr>
   <tr>
-    <td><strong>BayMax</strong></td>
+    <td><a href="https://gitlab.com/flutter20258662040/bay_max"><strong>BayMax</strong></a> · GitLab</td>
     <td>A Flutter health assistant with symptom tracking, AI-driven recommendations, and ElevenLabs voice integration. Firebase handles authentication and real-time synchronization of health records.</td>
   </tr>
   <tr>
-    <td><strong>ClassConnect</strong></td>
+    <td><a href="https://github.com/Sahil5610/ClassConnect"><strong>ClassConnect</strong></a> · GitHub</td>
     <td>A Flutter and Firebase app for classroom attendance and communication, with QR-based attendance, in-app chat, event updates, Google Sign-In, and biometric authentication.</td>
   </tr>
   <tr>
