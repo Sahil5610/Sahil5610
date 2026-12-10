@@ -73,8 +73,8 @@
   </picture>
 </p><p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sahil5610&amp;bg_color=211822&amp;color=F8BBD0&amp;line=EF93C4&amp;point=FF69B4&amp;hide_border=true">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sahil5610&amp;bg_color=FFF5FA&amp;color=742449&amp;line=D64089&amp;point=9D235D&amp;hide_border=true" alt="GitHub contribution activity graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&amp;bg_color=211822&amp;color=F8BBD0&amp;line=EF93C4&amp;point=FF69B4&amp;hide_border=true">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&amp;bg_color=FFF5FA&amp;color=742449&amp;line=D64089&amp;point=9D235D&amp;hide_border=true" alt="GitHub contribution activity graph">
   </picture>
 </p><!-- Contribution Snake: add .github/workflows/contribution-snake.yml and run it once from the Actions tab to generate the two SVGs on the output branch. --><h3 align="center">Contribution Snake</h3><p align="center">
   <picture>
