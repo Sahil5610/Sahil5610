@@ -1,68 +1,254 @@
+<!-- ==================== HEADER ==================== -->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:352039,55:9F4C81,100:EF93C4&height=170&section=header">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,55:EF93C4,100:FF69B4&height=170&section=header" alt="">
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:B91C1C,100:FBBF24&height=180&section=header">
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:DC2626,100:FBBF24&height=180&section=header"
+    alt="">
 </picture>
 
-<h1 align="center">Hey there, I'm Sahil Tamboli 👋</h1>
+<h1 align="center">
+  🏴‍☠️ Hey Nakama, I'm Sahil Tamboli!
+</h1>
+
+<h3 align="center">
+  AI & Data Science Student · AI & Full-Stack Developer
+</h3>
 
 <p align="center">
-  <strong>AI & Data Science Student · AI & Full-Stack Developer</strong>
+  <a href="https://giphy.com/gifs/anime-one-piece-luffy-1K8NlomCFNuKcGlHxT">
+    <img src="https://media.giphy.com/media/1K8NlomCFNuKcGlHxT/giphy.gif"
+      width="600" alt="Monkey D. Luffy">
+  </a>
 </p>
 
 <p align="center">
-  <img width="560" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=D64089&center=true&vCenter=true&width=560&height=48&lines=AI+Agents+%26+RAG+Applications;Python+Backend+Development;MERN+Stack+Development;Flutter+%26+Firebase+Apps;AWS+%26+Cloud+Engineering" alt="AI, Python backend, MERN stack, Flutter and cloud development">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1200&color=F59E0B&center=true&vCenter=true&width=650&height=55&lines=Exploring+the+Grand+Line+of+Technology;AI+Agents+%26+RAG+Applications;Python+Backend+Developer;MERN+Stack+Developer;Flutter+%26+Firebase+Developer;AWS+%26+Cloud+Engineering"
+    alt="Animated introduction">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Crew-Straw_Hat_Pirates-DC2626?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Journey-Grand_Line-FBBF24?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Coding-0284C7?style=for-the-badge">
 </p>
 
 <p align="center">
   <a href="https://github.com/Sahil5610?tab=followers">
-    <img src="https://img.shields.io/github/followers/Sahil5610?style=flat-square&logo=github&label=Followers&labelColor=392634&color=EF93C4" alt="GitHub followers">
+    <img src="https://img.shields.io/github/followers/Sahil5610?style=flat-square&logo=github&label=Followers&labelColor=111827&color=FBBF24" alt="GitHub followers">
   </a>
+
   <a href="https://github.com/Sahil5610?tab=repositories">
-    <img src="https://img.shields.io/github/user-stars/Sahil5610?style=flat-square&logo=github&label=Stars&labelColor=392634&color=F8BBD0" alt="Total GitHub stars">
+    <img src="https://img.shields.io/github/user-stars/Sahil5610?style=flat-square&logo=github&label=Stars&labelColor=111827&color=DC2626" alt="GitHub stars">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Sahil5610&style=flat-square&label=Profile+Views&color=FF69B4" alt="Profile views">
+
+  <img src="https://komarev.com/ghpvc/?username=Sahil5610&style=flat-square&label=Profile+Views&color=0284C7" alt="Profile views">
 </p>
 
-<h2 align="center">About Me</h2>
+---
 
-<table align="center" width="100%">
+<!-- ==================== ABOUT ME ==================== -->
+
+<h2 align="center">☀️ Captain's Log — About Me</h2>
+
+<table width="100%">
   <tr>
+
     <td width="65%" valign="middle">
+
       <p>
-        I'm a B.E. Artificial Intelligence & Data Science student at
-        Dr. D. Y. Patil Institute of Technology, Pimpri, Pune,
+        🎓 I'm a B.E. Artificial Intelligence & Data Science student
+        at Dr. D. Y. Patil Institute of Technology, Pimpri, Pune,
         graduating in 2027.
       </p>
+
       <p>
-        I build AI-powered applications, REST APIs, and full-stack
-        software using Python, FastAPI, React, Node.js, Express.js,
-        and MongoDB. My interests include Generative AI, RAG,
-        AI agents, and backend engineering.
+        💻 I build full-stack applications, intelligent AI agents,
+        RAG pipelines, and reliable backend systems.
       </p>
+
       <p>
-        My projects span AI resume analysis, developer issue management,
-        machine learning, mobile applications, and IoT systems.
+        🚀 My current adventure involves Python, FastAPI, React.js,
+        Node.js, Express.js, MongoDB, and Generative AI.
       </p>
+
       <p>
-        I'm continuously improving my problem-solving skills,
-        exploring AWS and cloud infrastructure, and looking for
-        opportunities in software engineering and AI development.
+        ☁️ I'm exploring AWS infrastructure, cloud engineering,
+        and scalable application development.
       </p>
+
+      <p>
+        🤝 Open to software engineering and AI development
+        internships, collaborations, and open-source opportunities.
+      </p>
+
+      <p>
+        Every bug is a battle, every project is a new island,
+        and every commit takes me one step further.
+      </p>
+
     </td>
+
     <td width="35%" align="center" valign="middle">
-      <a href="https://github.com/Sahil5610">
-        <img src="https://github.com/Sahil5610.png?size=240" width="200" alt="Sahil Tamboli's GitHub avatar">
+
+      <a href="https://giphy.com/gifs/one-piece-luffy-gear-5-4eTuzu8xIEqdDfPu9J">
+        <img src="https://media.giphy.com/media/4eTuzu8xIEqdDfPu9J/giphy.gif"
+          width="280" alt="Luffy Gear 5">
       </a>
+
+      <h3>☀️ Gear 5 Mode</h3>
+
+      <code>Learning without limits</code>
+
     </td>
+
   </tr>
 </table>
 
-<h2 align="center">Tech Stack</h2>
+---
+
+<!-- ==================== DEVELOPER CREW ==================== -->
+
+<h2 align="center">⚓ My Developer Crew</h2>
+
+<table width="100%">
+
+  <tr>
+
+    <td width="33%" align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/1K8NlomCFNuKcGlHxT/giphy.gif"
+        width="220" alt="Monkey D. Luffy">
+
+      <h3>🔴 Luffy</h3>
+      <strong>Full-Stack Development</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb">
+
+      <br><br>
+
+      <code>MERN Stack</code>
+
+    </td>
+
+    <td width="33%" align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/X6UKH7nxchwgY5IY59/giphy.gif"
+        width="220" alt="Roronoa Zoro">
+
+      <h3>🟢 Zoro</h3>
+      <strong>Backend Engineering</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=py,fastapi,mysql,postgres">
+
+      <br><br>
+
+      <code>APIs & Databases</code>
+
+    </td>
+
+    <td width="33%" align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/RJwAL5aTEhopZhS1Ms/giphy.gif"
+        width="220" alt="Tony Tony Chopper">
+
+      <h3>🩷 Chopper</h3>
+      <strong>Artificial Intelligence</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=py,sklearn">
+
+      <br><br>
+
+      <code>ML · RAG · LLMs</code>
+
+    </td>
+
+  </tr>
+
+  <tr>
+
+    <td align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/wbDRPME088E92Oekuz/giphy.gif"
+        width="220" alt="Nami">
+
+      <h3>🟠 Nami</h3>
+      <strong>Frontend Development</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=react,tailwind,flutter">
+
+      <br><br>
+
+      <code>UI & Responsive Design</code>
+
+    </td>
+
+    <td align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/2vq8OIxjHefDH9d53p/giphy.gif"
+        width="220" alt="Straw Hat crew">
+
+      <h3>⚓ Straw Hats</h3>
+      <strong>Developer Collaboration</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab">
+
+      <br><br>
+
+      <code>Git & Version Control</code>
+
+    </td>
+
+    <td align="center" valign="top">
+
+      <img
+        src="https://media.giphy.com/media/4eTuzu8xIEqdDfPu9J/giphy.gif"
+        width="220" alt="Luffy Gear 5">
+
+      <h3>☀️ Gear 5</h3>
+      <strong>Cloud & DevOps</strong>
+
+      <br><br>
+
+      <img src="https://skillicons.dev/icons?i=aws,docker,terraform">
+
+      <br><br>
+
+      <code>Cloud Infrastructure</code>
+
+    </td>
+
+  </tr>
+
+</table>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+<h2 align="center">⚔️ My Arsenal — Technical Skills</h2>
 
 <p align="center">
   <strong>Programming Languages</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=py,js,cpp,dart&perline=4" alt="Python, JavaScript, C++, Dart">
+  <img src="https://skillicons.dev/icons?i=py,js,cpp,dart&perline=4">
   <br><br>
   <code>Python</code> · <code>JavaScript</code> ·
   <code>SQL</code> · <code>Dart</code>
@@ -71,16 +257,16 @@
 <p align="center">
   <strong>Backend Development</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask&perline=4" alt="FastAPI, Node.js, Express.js, Flask">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask&perline=4">
   <br><br>
   <code>REST APIs</code> · <code>Mongoose</code> ·
   <code>Authentication</code> · <code>API Integration</code>
 </p>
 
 <p align="center">
-  <strong>Frontend & Mobile Development</strong>
+  <strong>Frontend & Mobile</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,flutter&perline=5" alt="React, Tailwind CSS, HTML, CSS, Flutter">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,flutter&perline=5">
   <br><br>
   <code>React Router</code> · <code>Axios</code> ·
   <code>Streamlit</code> · <code>Responsive Design</code>
@@ -89,7 +275,7 @@
 <p align="center">
   <strong>Databases</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=4" alt="MongoDB, MySQL, PostgreSQL, Firebase">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=4">
   <br><br>
   <code>ChromaDB</code> · <code>FAISS</code> ·
   <code>Vector Databases</code>
@@ -97,23 +283,32 @@
 
 <p align="center">
   <strong>Artificial Intelligence & Machine Learning</strong>
+
   <br><br>
-  <img src="https://skillicons.dev/icons?i=sklearn&perline=1" alt="Scikit-learn">
+
+  <img src="https://skillicons.dev/icons?i=py,sklearn&perline=2">
+
   <br><br>
+
   <code>LangChain</code> · <code>LlamaIndex</code> ·
   <code>Gemini API</code> · <code>OpenAI API</code>
+
   <br>
+
   <code>RAG</code> · <code>AI Agents</code> ·
   <code>Prompt Engineering</code> · <code>Semantic Search</code>
+
   <br>
+
   <code>Machine Learning</code> · <code>NLP</code> ·
   <code>Pandas</code> · <code>NumPy</code> · <code>YOLOv8</code>
+
 </p>
 
 <p align="center">
   <strong>Cloud & DevOps</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux&perline=4" alt="AWS, Docker, Terraform, Linux">
+  <img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux&perline=4">
   <br><br>
   <code>EC2</code> · <code>S3</code> · <code>VPC</code> ·
   <code>IAM</code> · <code>RDS</code> · <code>CloudWatch</code>
@@ -122,72 +317,120 @@
 <p align="center">
   <strong>Development Tools & Testing</strong>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&perline=5" alt="Git, GitHub, GitLab, Postman, VS Code">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&perline=5">
   <br><br>
-  <code>Unit Testing</code> · <code>Code0</code> ·
-  <code>OpenAI Codex</code> · <code>API Testing</code>
+  <code>Unit Testing</code> · <code>API Testing</code> ·
+  <code>Code0</code> · <code>OpenAI Codex</code>
 </p>
 
-<h2 align="center">Featured Projects</h2>
+---
 
-<table align="center" width="100%">
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+<h2 align="center">🗺️ Islands Conquered — Featured Projects</h2>
+
+<h3 align="center">🏝️ DevTrack — Developer Issue Management System</h3>
+
+<p align="center">
+  <a href="https://github.com/Sahil5610/DevTrack">
+    <img width="95%"
+      src="https://raw.githubusercontent.com/Sahil5610/DevTrack/main/docs/screenshots/dashboard.png"
+      alt="DevTrack dashboard">
+  </a>
+</p>
+
+<p align="center">
+  A full-stack MERN application for development issue tracking,
+  developer assignment, and team collaboration.
+</p>
+
+<p align="center">
+  Firebase authentication · CRUD APIs · Search and filtering
+  <br>
+  Kanban board · Analytics dashboard · Issue discussions
+  <br>
+  Automated regression tests · Postman API testing
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,firebase,tailwind">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sahil5610/DevTrack">
+    <img src="https://img.shields.io/badge/View_Project-DevTrack-DC2626?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+<br>
+
+<h3 align="center">🏝️ ResuMate — AI Resume Reviewer Agent</h3>
+
+<p align="center">
+  An AI-powered resume analysis platform that compares resumes
+  against job descriptions using Retrieval-Augmented Generation.
+</p>
+
+<p align="center">
+  Semantic retrieval · Skill-gap analysis · ATS recommendations
+  <br>
+  Personalized interview questions · Modular REST APIs
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,react">
+  <br><br>
+  <code>LangChain</code> · <code>Gemini API</code> ·
+  <code>ChromaDB</code> · <code>RAG</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sahil5610/Resu_Mate">
+    <img src="https://img.shields.io/badge/View_Project-ResuMate-F59E0B?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+<br>
+
+<h3 align="center">🏝️ Customer Churn Prediction</h3>
+
+<p align="center">
+  An end-to-end machine learning system for predicting customer churn
+  using Python, FastAPI, and MySQL.
+</p>
+
+<p align="center">
+  Data preprocessing · Feature engineering · Model evaluation
+  <br>
+  REST prediction APIs · Gradient Boosting
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Model_Accuracy-80.48%25-16A34A?style=for-the-badge">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,mysql,sklearn">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sahil5610/Customer_churn_prediction">
+    <img src="https://img.shields.io/badge/View_Project-Customer_Churn-0284C7?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+---
+
+<!-- ==================== OTHER PROJECTS ==================== -->
+
+<h2 align="center">🌊 Other Adventures</h2>
+
+<table width="100%">
 
   <tr>
     <th align="left">Project</th>
-    <th align="left">What I Built</th>
-    <th align="left">Tech Stack</th>
-  </tr>
-
-  <tr>
-    <td>
-      <a href="https://github.com/Sahil5610/DevTrack">
-        <strong>DevTrack</strong>
-      </a>
-    </td>
-    <td>
-      A full-stack developer issue management platform featuring
-      Firebase authentication, issue tracking, developer assignment,
-      search and filtering, Kanban board, analytics dashboard,
-      and issue discussions. Includes REST API validation,
-      automated regression tests, and Postman testing.
-    </td>
-    <td>
-      MongoDB, Express.js, React, Node.js, Firebase, Tailwind CSS
-    </td>
-  </tr>
-
-  <tr>
-    <td>
-      <a href="https://github.com/Sahil5610/Resu_Mate">
-        <strong>ResuMate</strong>
-      </a>
-    </td>
-    <td>
-      An AI-powered resume analysis platform that compares resumes
-      against job descriptions using RAG. Provides semantic retrieval,
-      skill-gap analysis, ATS recommendations, and personalized
-      interview question generation.
-    </td>
-    <td>
-      React, FastAPI, Python, LangChain, Gemini, ChromaDB
-    </td>
-  </tr>
-
-  <tr>
-    <td>
-      <a href="https://github.com/Sahil5610/Customer_churn_prediction">
-        <strong>Customer Churn Prediction</strong>
-      </a>
-    </td>
-    <td>
-      An end-to-end machine learning application for predicting
-      customer churn. Includes data preprocessing, feature engineering,
-      model comparison, and REST prediction APIs. Achieved
-      approximately 80.48% accuracy using Gradient Boosting.
-    </td>
-    <td>
-      Python, FastAPI, MySQL, Scikit-learn, Pandas, NumPy
-    </td>
+    <th align="left">Description</th>
+    <th align="left">Technologies</th>
   </tr>
 
   <tr>
@@ -195,17 +438,13 @@
       <a href="https://gitlab.com/flutter20258662040/bay_max">
         <strong>BayMax</strong>
       </a>
-      · GitLab
     </td>
     <td>
-      A Flutter healthcare assistant with symptom tracking,
-      AI-driven recommendations, health monitoring,
-      and ElevenLabs voice integration. Uses Firebase for
-      authentication and health record synchronization.
+      AI-powered healthcare assistant with symptom tracking,
+      health monitoring, voice integration, and cloud-based
+      health records.
     </td>
-    <td>
-      Flutter, Dart, Firebase, AI, ElevenLabs
-    </td>
+    <td>Flutter, Firebase, Dart, AI</td>
   </tr>
 
   <tr>
@@ -215,130 +454,249 @@
       </a>
     </td>
     <td>
-      A classroom attendance and communication application with
-      QR-based attendance, in-app chat, event updates,
-      Google Sign-In, and biometric authentication.
+      Classroom attendance and communication application
+      with QR attendance, chat, event updates,
+      and biometric authentication.
     </td>
-    <td>
-      Flutter, Dart, Firebase
-    </td>
+    <td>Flutter, Firebase, Dart</td>
   </tr>
 
   <tr>
+    <td><strong>ShastraNetra</strong></td>
     <td>
-      <strong>ShastraNetra</strong>
+      ESP32 monitoring robot with a Flutter joystick interface,
+      live video streaming, and YOLOv8 object detection.
     </td>
-    <td>
-      An ESP32 monitoring robot with a Flutter joystick interface
-      connected through a Flask API. Uses ESP32-CAM for video
-      streaming and YOLOv8 for object detection.
-    </td>
-    <td>
-      ESP32, Python, Flask, Flutter, YOLOv8
-    </td>
+    <td>ESP32, Flutter, Flask, YOLOv8</td>
   </tr>
 
   <tr>
+    <td><strong>FoodieAI</strong></td>
     <td>
-      <strong>FoodieAI</strong>
+      AI restaurant and dish recommendation system
+      using semantic search and contextual recommendations.
     </td>
+    <td>Python, FastAPI, FAISS, RAG</td>
+  </tr>
+
+  <tr>
+    <td><strong>Smart Challan</strong></td>
     <td>
-      An AI-powered restaurant and dish recommendation system
-      combining TF-IDF, truncated SVD, and FAISS similarity
-      search with LLM-generated explanations.
+      RAG-based challan generator with intelligent
+      information retrieval.
     </td>
+    <td>FastAPI, Gemini, ChromaDB</td>
+  </tr>
+
+  <tr>
+    <td><strong>Shreenath Lake View</strong></td>
     <td>
-      Python, FastAPI, Streamlit, FAISS, NLP, RAG
+      Society management application with role-based functionality.
     </td>
+    <td>Flutter, Firebase</td>
+  </tr>
+
+  <tr>
+    <td><strong>Plant Health Monitoring</strong></td>
+    <td>
+      Final-year research project on lightweight edge AI
+      for smartphone-based plant health monitoring.
+    </td>
+    <td>Python, Computer Vision, Edge AI</td>
   </tr>
 
 </table>
 
-<h3 align="center">DevTrack -- Project Preview</h3>
+---
+
+<!-- ==================== EXPERIENCE ==================== -->
+
+<h2 align="center">🏆 Milestones — Experience & Achievements</h2>
+
+<table width="100%">
+  <tr>
+
+    <td width="70%">
+
+      <p>
+        🏅 <strong>SuperX Hackathon — Top 12</strong><br>
+        Presented BayMax, an AI-powered Flutter healthcare assistant.
+      </p>
+
+      <p>
+        🤖 <strong>IoT and Robotics Intern — Incubators</strong><br>
+        Worked with ESP32 microcontrollers, sensors, wireless
+        communication, and robotic control systems.
+        Developed the ShastraNetra monitoring prototype.
+      </p>
+
+      <p>
+        📱 <strong>Flutter Development Training — Core2Web</strong><br>
+        Completed mobile application development training
+        covering Flutter, Dart, reusable widgets,
+        state management, and Firebase.
+      </p>
+
+    </td>
+
+    <td width="30%" align="center">
+
+      <img
+        src="https://media.giphy.com/media/7FfN9Dm99fjO7LHQET/giphy.gif"
+        width="230" alt="Luffy animation">
+
+    </td>
+
+  </tr>
+</table>
+
+---
+
+<!-- ==================== LEARNING ==================== -->
+
+<h2 align="center">🧭 Next Destination</h2>
 
 <p align="center">
-  <a href="https://github.com/Sahil5610/DevTrack">
-    <img width="90%" src="https://raw.githubusercontent.com/Sahil5610/DevTrack/main/docs/screenshots/dashboard.png" alt="DevTrack analytics dashboard">
-  </a>
+
+  <img
+    src="https://media.giphy.com/media/mUd5xabwd7eH1efBGn/giphy.gif"
+    width="380"
+    alt="Gear 5 Luffy">
+
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sahil5610/DevTrack">
-    <img src="https://img.shields.io/badge/View_Project-DevTrack-D64089?style=for-the-badge&logo=github&logoColor=white" alt="View DevTrack project">
-  </a>
+  <strong>Currently exploring and improving</strong>
 </p>
-
-<h3 align="center">More Projects</h3>
-
-- **Smart Challan** — A RAG-based challan generator built with FastAPI, Gemini, and ChromaDB.
-- **Shreenath Lake View** — A Flutter society management application with role-based features.
-- **Personal Portfolio** — A responsive Flutter web portfolio hosted on Netlify.
-- **Final Year Project** — Researching lightweight edge AI for plant health monitoring using smartphone images.
-
-<h2 align="center">Experience & Achievements</h2>
-
-- **IoT and Robotics Intern · Incubators** — Worked with ESP32 microcontrollers, sensors, and wireless communication. Developed and debugged the ShastraNetra monitoring prototype.
-
-- **SuperX Hackathon · Top 12** — Presented BayMax, an AI-powered Flutter healthcare assistant.
-
-- **Mobile Application Development in Flutter · Incubators by Core2Web** — Completed in November 2025. Training covered Flutter, Dart, reusable widgets, state management, and Firebase.
-
-<h2 align="center">Currently Exploring</h2>
 
 <p align="center">
 
-  <code>Generative AI</code>
-  · <code>AI Agents</code>
-  · <code>Backend Engineering</code>
-  · <code>MERN Stack</code>
+  <code>Agentic AI</code> ·
+  <code>Advanced RAG</code> ·
+  <code>Full-Stack Development</code>
 
   <br><br>
 
-  <code>System Design</code>
-  · <code>Cloud Infrastructure</code>
-  · <code>Data Structures & Algorithms</code>
+  <code>Backend Architecture</code> ·
+  <code>System Design</code> ·
+  <code>AWS Cloud Engineering</code>
+
+  <br><br>
+
+  <code>Data Structures & Algorithms</code> ·
+  <code>Problem Solving</code>
 
 </p>
 
-<h2 align="center">GitHub Activity</h2>
+---
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+<h2 align="center">📊 Captain's Activity</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sahil5610&hide_border=true&background=211822&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=F8BBD0&dates=E6B6D0">
-    <img width="495" src="https://streak-stats.demolab.com?user=Sahil5610&hide_border=true&background=FFF5FA&ring=EF93C4&fire=FF69B4&currStreakLabel=9D235D&currStreakNum=392634&sideNums=392634&sideLabels=742449&dates=68465B" alt="GitHub contribution streak">
+
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com?user=Sahil5610&hide_border=true&background=0B132B&ring=DC2626&fire=FBBF24&currStreakLabel=FBBF24&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FBBF24&dates=94A3B8">
+
+    <img width="500"
+      src="https://streak-stats.demolab.com?user=Sahil5610&hide_border=true&background=FFF7ED&ring=DC2626&fire=F59E0B&currStreakLabel=B91C1C&currStreakNum=111827&sideNums=111827&sideLabels=B45309&dates=475569"
+      alt="GitHub contribution streak">
+
   </picture>
 </p>
 
 <p align="center">
+
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&bg_color=211822&color=F8BBD0&line=EF93C4&point=FF69B4&hide_border=true">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&bg_color=FFF5FA&color=742449&line=D64089&point=9D235D&hide_border=true" alt="GitHub contribution activity graph">
+
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&bg_color=0B132B&color=FBBF24&line=DC2626&point=FBBF24&hide_border=true">
+
+    <img width="100%"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sahil5610&bg_color=FFF7ED&color=B45309&line=DC2626&point=F59E0B&hide_border=true"
+      alt="GitHub contribution graph">
+
   </picture>
+
 </p>
 
-<h3 align="center">Contribution Snake</h3>
+---
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+<h2 align="center">🐍 Sea King's Journey</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahil5610/Sahil5610/output/github-contribution-grid-snake-dark.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/Sahil5610/Sahil5610/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake">
+
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Sahil5610/Sahil5610/output/github-contribution-grid-snake-dark.svg">
+
+    <img width="100%"
+      src="https://raw.githubusercontent.com/Sahil5610/Sahil5610/output/github-contribution-grid-snake.svg"
+      alt="GitHub contribution snake">
+
   </picture>
 </p>
 
-<h2 align="center">Connect With Me</h2>
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+<h2 align="center">🤝 Join My Crew</h2>
 
 <p align="center">
+  <strong>Let's build something extraordinary together.</strong>
+</p>
+
+<p align="center">
+
   <a href="https://www.linkedin.com/in/sahiltamboli561">
-    <img src="https://img.shields.io/badge/LinkedIn-F8BBD0?style=for-the-badge&logo=linkedin&logoColor=392634" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 
   <a href="https://github.com/Sahil5610">
-    <img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=392634" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white">
   </a>
 
   <a href="mailto:sahiltamboli561@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=392634" alt="Email Sahil">
+    <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
+
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,55:EF93C4,100:F8BBD0&height=120&section=footer" alt="">
+---
+
+<!-- ==================== FOOTER ==================== -->
+
+<h2 align="center">🏴‍☠️ See You on the Grand Line!</h2>
+
+<p align="center">
+  <img
+    src="https://media.giphy.com/media/2vq8OIxjHefDH9d53p/giphy.gif"
+    width="500"
+    alt="Straw Hat Pirates">
+</p>
+
+<p align="center">
+  <strong>
+    Keep learning. Keep building. Keep chasing your dreams.
+  </strong>
+</p>
+
+<p align="center">
+  <em>The adventure is far from over.</em>
+</p>
+
+<p align="center">
+  <sub>
+    One Piece fan-themed profile.
+    Character animations belong to their respective rights holders.
+  </sub>
+</p>
+
+<img width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:DC2626,100:FBBF24&height=130&section=footer"
+  alt="">
